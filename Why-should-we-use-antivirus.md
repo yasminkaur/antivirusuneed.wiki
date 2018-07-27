@@ -1,3 +1,4 @@
+
 One question that I get all the time from people who are thinking about buying antivirus is "why should I use antivirus"
 The main reason and risk is that personal information can get stolen such as credit card and id number. That means hackers can use both your money and name for whatever they want, without you knowing it.
 **Some details you must know before you choose your antivirus software.**
