@@ -36,7 +36,7 @@ The main reason and risk is that personal information can get stolen such as cre
    Signature-based detection.
 
 Antivirus will only help you to protect your systems if and only if you want it to keep your system safe.
-We also provide help and support for Setup, Activation and Installation of all type of PC, Laptop software please visit [https://antivirusdaddy.com/](https://antivirusdaddy.com/)
+We also provide help and support for Setup, Activation and Installation of all type of PC, Laptop software please visit [https://antivirusdaddy.net/](https://antivirusdaddy.net/)
 
 
 
